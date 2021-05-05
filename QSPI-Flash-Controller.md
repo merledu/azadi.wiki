@@ -5,3 +5,5 @@ Flash can not be treated like normal memory. While you can read from flash fairl
 For these reasons, flash memory make a good ROM addition to your design. Furthermore, no matter how hard we try to keep our interface with the flash device dependent, we always land up with some parameters that have to be set according to vendor specific chips. More on that later. Let us start by reviewing what a flash controller can do and how many modes it can operate in when communicating with the flash.
 
 # Adding a QSPI Flash Controller
+
+The first functionality that we implemented in our flash controller is it's ability to read from flash memory. A basic read SPI transaction could read one word every 64 clock cycles. 8 of those cycles are for the read command, 24 cycles for the address and then the data that is read back takes 32 cycles. 
