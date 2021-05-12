@@ -7,3 +7,5 @@ For these reasons, flash memory make a good ROM addition to your design. Further
 # Adding a QSPI Flash Controller
 
 The first functionality that we implemented in our flash controller is it's ability to read from flash memory. A basic read SPI transaction could read one word every 64 clock cycles. 8 of those cycles are for the read command, 24 cycles for the address and then the data that is read back takes 32 cycles. 
+
+![Basic SPI read transaction](https://drive.google.com/file/d/1exHTHqk3axCRkEWSv5WtgbzmSh1BAdIn/view?usp=sharing)
